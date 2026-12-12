@@ -1,0 +1,30 @@
+Step 1 — Go to the project folder:
+
+cd C:\Users\jayan\OneDrive\Desktop\todolist
+
+Copy
+bash
+Step 2 — Install dependencies (skip if already done):
+
+pip install -r requirements.txt
+
+Copy
+bash
+Step 3 — Start the app:
+
+python app.py
+
+Copy
+bash
+Step 4 — Open in browser:
+
+http://127.0.0.1:5000
+
+Copy
+You should see this in the terminal when it's running:
+
+* Running on http://127.0.0.1:5000
+* Debug mode: on
+
+Copy
+To stop the server, press Ctrl + C in the terminal.
